@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "382193907755",
+    "project_id": "ejemplologin-5df56",
+    "storage_bucket": "ejemplologin-5df56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:382193907755:android:870edb5ce805188c99526e",
+        "android_client_info": {
+          "package_name": "ortega.adolfo.practicaautentificacionortegaadolfo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoODfpqkcGrsiEt3K74xDjRrZLmWBu0nw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
