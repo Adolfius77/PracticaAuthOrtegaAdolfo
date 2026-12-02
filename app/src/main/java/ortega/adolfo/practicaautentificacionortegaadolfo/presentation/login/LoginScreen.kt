@@ -38,7 +38,7 @@ import ortega.adolfo.practicaautentificacionortegaadolfo.ui.theme.SelectedField
 import ortega.adolfo.practicaautentificacionortegaadolfo.ui.theme.UnselectedField
 
 @Composable
-fun LoginScreen(auth: FirebaseAuth) {
+fun LoginScreen(auth: FirebaseAuth, navigateToHome: () -> Unit) {
     var email by remember { mutableStateOf("") }
     var password by remember { mutableStateOf("") }
     Column(
@@ -97,7 +97,7 @@ fun LoginScreen(auth: FirebaseAuth) {
             onClick = {
                 auth.signInWithEmailAndPassword(email,password).addOnCompleteListener { task ->
                     if(task.isSuccessful){
-                        //navegar
+                        navigateToHome()
                         Log.i("aris", "LOGIN OK")
                     }else{
                         //error
